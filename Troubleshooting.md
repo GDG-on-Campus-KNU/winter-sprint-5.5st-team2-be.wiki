@@ -1,5 +1,3 @@
-깃허브(GitHub) 리포지토리의 README, Wiki 또는 PR 본문에 바로 복사해서 붙여넣으실 수 있도록 깔끔한 마크다운(Markdown) 양식으로 정리해 드립니다.
-
 ---
 
 # 🛠 트러블슈팅 및 리팩토링 내역 (Troubleshooting & Refactoring)
