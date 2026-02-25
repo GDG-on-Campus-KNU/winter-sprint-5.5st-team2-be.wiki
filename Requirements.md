@@ -67,4 +67,3 @@
 * **Docs:** Springdoc-openapi (Swagger)
 
 ---
-_최종 수정일: 2026-02-25_
