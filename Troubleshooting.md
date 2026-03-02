@@ -182,14 +182,3 @@
   4. DTO를 `dto/cart/`, `dto/login/`, `dto/order/`, `dto/product/`, `dto/user/` 하위 패키지로 분리
   5. `CartConstants` 클래스를 생성하여 무료 배송 기준 금액, 기본 배송비 등 매직 넘버를 상수로 추출
 
-
-## 14. `/api/users/me` 응답에 프로필 정보 누락
-
-* **문제 상황 (Issue)**
-  * 마이페이지(`/api/users/me`) API 응답에 사용자의 기본 프로필 정보(id, email, userName, phone, address)가 포함되지 않아 프론트엔드에서 마이페이지 화면을 구성할 수 없었습니다.
-
-* **원인 (Cause)**
-  * `MyPageResponse` DTO 설계 시 통계 정보(role, couponCount, orderCount, createdAt)만 포함하고, 사용자 프로필 필드를 누락했습니다.
-
-* **해결 (Resolution)**
-  * `MyPageResponse` record에 `id`, `email`, `userName`, `phone`, `address` 필드를 추가하고, `UserService`에서 `User` 엔티티로부터 해당 필드들을 매핑하도록 수정했습니다.
