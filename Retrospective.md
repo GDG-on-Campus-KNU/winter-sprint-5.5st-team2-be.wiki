@@ -4,6 +4,7 @@
 <details>
 <summary>김재광(BE)</summary>
 <div markdown="1">
+
 # 📑 프로젝트 회고: 협업의 기준을 세우고 설계의 가치를 배우다
 
 ## 1. GitHub Flow: '함께' 만드는 코드의 즐거움
