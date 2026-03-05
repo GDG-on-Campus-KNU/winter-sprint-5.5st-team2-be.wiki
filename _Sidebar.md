@@ -15,5 +15,3 @@
     * └─ [[ADR]]
 * 📁 **4. Retrospective**
     * └─ [[Retrospective]]
-* 📁 **5. Presentation**
-    * └─ [[Presentation]]
